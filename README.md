@@ -6,4 +6,4 @@ Portfolio and résumé at https://jpluker.github.io/. This is a static GitHub Pa
 
 `python3 -m http.server 8080`
 
-Open http://localhost:8080/. The résumé is at `/resume/`. The project screenshot assets are from Joseph’s public Ping Watchdog and WatcherLauncher sites. No raw LinkedIn export is stored here.
+Open http://localhost:8080/. The résumé is on the homepage; `/resume/` redirects to it. Project links open a public app, release, or install guide. The screenshot is from the public Ping Watchdog site. No raw LinkedIn export is stored here.
