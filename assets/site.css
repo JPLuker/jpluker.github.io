@@ -29,3 +29,5 @@ section[id]{scroll-margin-top:1rem}.section-title{border-top:1px solid var(--rul
 @media (prefers-reduced-motion:reduce) {
   .scroll-nav .top{transition:none}
 }
+
+.project-detail .back{display:inline-flex;align-items:center;gap:.35rem;min-height:2.75rem;margin-top:.55rem;color:var(--accent);font-weight:650}.project-detail .resume-heading{padding:clamp(1.4rem,4vw,2.6rem) 0 1.5rem}.project-detail .resume-section ol{padding-left:1.2rem;margin:0 0 1rem}.project-detail .button{min-height:2.75rem}
