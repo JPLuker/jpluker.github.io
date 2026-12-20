@@ -1,6 +1,3 @@
-const printButton = document.getElementById("print");
-if (printButton) { printButton.hidden = false; printButton.addEventListener("click", () => window.print()); }
-
 const opening = document.getElementById("opening");
 const bar = document.querySelector(".top");
 const projects = document.getElementById("projects");
